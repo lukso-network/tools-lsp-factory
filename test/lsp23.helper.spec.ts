@@ -17,7 +17,7 @@ describe('lsp23.helper', () => {
     salt: ('0x' + '00'.repeat(32)) as `0x${string}`,
     upBaseContractAddress: '0x3024D38EA2434BA6635003Dc1BDC0daB5882ED4F',
     kmBaseContractAddress: '0x2Fe3AeD98684E7351aD2D408A43cE09a738BF8a4',
-    lsp23FactoryAddress: '0x2300000A84D25dF63081feAa37ba6b62C4c89a30',
+    lsp23FactoryAddress: '0x2302222D55e2087a5e092E57e1D35Ed24C4123E3',
     upInitOwner: '0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045',
   };
 

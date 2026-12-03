@@ -40,7 +40,9 @@ Deployments use [viem](https://viem.sh/) and [LSP23LinkedContractsFactory](https
 | Ethereum Mainnet | 1        |
 | BASE             | 8453     |
 
-All factory contracts are deployed at the same deterministic address on every supported chain (`0x2300000A84D25dF63081feAa37ba6b62C4c89a30`).
+Universal Profiles are deployed through the LSP23 Linked Contracts Factory V2 at the same deterministic address on every supported chain (`0x2302222D55e2087a5e092E57e1D35Ed24C4123E3`).
+
+V2 includes the profile's initialization data in the address calculation, so no one else can deploy a different contract at a profile's predicted address. The previous factory (`0x2300000A84D25dF63081feAa37ba6b62C4c89a30`) is only needed to re-create profiles that were created with it at the same address on another chain. To deploy V2 on a new chain, see the [LSP23 package README](https://github.com/lukso-network/lsp-smart-contracts/blob/main/packages/lsp23-contracts/README.md#deploy-the-factory-on-a-new-chain).
 
 ---
 

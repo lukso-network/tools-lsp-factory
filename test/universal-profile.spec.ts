@@ -272,7 +272,7 @@ describe('UniversalProfile', () => {
       const params = mockedDeployViaLSP23.mock.calls[0][2];
       expect(params.upBaseContractAddress).toBe('0x3024D38EA2434BA6635003Dc1BDC0daB5882ED4F');
       expect(params.kmBaseContractAddress).toBe('0x2Fe3AeD98684E7351aD2D408A43cE09a738BF8a4');
-      expect(params.lsp23FactoryAddress).toBe('0x2300000A84D25dF63081feAa37ba6b62C4c89a30');
+      expect(params.lsp23FactoryAddress).toBe('0x2302222D55e2087a5e092E57e1D35Ed24C4123E3');
     });
 
     it('should fallback to last known version when requested version does not exist', async () => {
@@ -330,7 +330,7 @@ describe('UniversalProfile', () => {
       const call = mockedCompute.mock.calls[0];
       expect(call[0]).toBe(publicClient);
       expect(call[1].salt).toBe(MOCK_SALT);
-      expect(call[1].lsp23FactoryAddress).toBe('0x2300000A84D25dF63081feAa37ba6b62C4c89a30');
+      expect(call[1].lsp23FactoryAddress).toBe('0x2302222D55e2087a5e092E57e1D35Ed24C4123E3');
     });
 
     it('should produce consistent results with the same salt', async () => {
